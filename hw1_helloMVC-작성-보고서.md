@@ -3,7 +3,7 @@
 이름 : 이경민
 
 1)registerForm.jsp
-style은 loginForm.jsp의 것을 그대로 가져왔고, <body></body>에서 id, password, name, gender, email을 입력받을 수 있도록 했습니다.
+style은 loginForm.jsp의 것을 그대로 가져왔고, body에서 id, password, name, gender, email을 입력받을 수 있도록 했습니다.
 
 2)DoRegister.java
 doPost() 메소드 내부에 id, password, name, gender, email 변수를 만들어 request.getParameter() 메소드를 통해 각각의 변수에 알맞은 값을 불러와 저장하고, Customer 클래스의 생성자를 통해 새로운 customer 객체를 만들었습니다.
